@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet and Exercise Tracker</title>
+</head>
+<body>
+    
+    <table width="90%">
+        <tr>
+            <td align="center" bgcolor="wheat">
+                <h1>Weekly Diet & Exercise Tracker</h1>
+                <p>Monitor your meals and workouts for a healthier lifestyle.</p>
+            </td>
+        </tr>
+
+        <tr>
+            <td width="60%"> 
+                <form>
+
+                    <fieldset>
+                        <legend> <h3>Personal Info</h3> </legend>
+                        <table cellpadding="5">
+                           <tr><td>Name:</td><td><input type="text" name="NAME" required></td></tr>
+                           <tr><td>Age:</td><td><input type="number" name="AGE" required min="0"></td></tr>
+                           <tr> <td> Gender:</td>
+                           <td>
+                           <select name="gender">
+                             <option value="">Select</option>
+                             <option>Male</option>
+                             <option>Female</option>
+                            </select>
+                            </td>
+                            </tr>
+                        </table>
+                    </fieldset>        
+            
+                    <fieldset>
+                        <legend> <h3>Diet Tracking (Mon-Fri)</h3> </legend>
+                        <table border="1px" cellpadding="5" cellspacing="0px">
+                
+                            <tr><th>Day</th>
+                            <th>Calories</th></tr>
+                
+                            <tr><td>Mon</td><td>
+                                <input type="number" name="dtM">
+                            </td></tr>
+                            <tr><td>Tue</td><td>
+                                <input type="number" name="dtT">
+                            </td></tr>
+                            <tr><td>Wed</td><td>
+                                <input type="number" name="dtW" >
+                            </td></tr>
+                            <tr><td>Thu</td><td>
+                                <input type="number" name="dtTH">
+                            </td></tr>
+                            <tr><td>Fri</td><td>
+                                <input type="number" name="dtF">
+                            </td></tr>
+                        </table>
+                    </fieldset>
+        
+                    <fieldset>
+                        <legend> <h3> Exercise (Mon-Fri)</h3> </legend>
+                        <table border="1px" cellpadding="5" cellspacing="0px">
+                
+                            <tr><th>Day</th>
+                            <th>Calories</th></tr>
+                
+                            <tr><td>Mon</td><td>
+                                <input type="number" name="eM">
+                            </td></tr>
+                            <tr><td>Tue</td><td>
+                                <input type="number" name="eT">
+                            </td></tr>
+                            <tr><td>Wed</td><td>
+                                <input type="number" name="eW" >
+                            </td></tr>
+                            <tr><td>Thu</td><td>
+                                <input type="number" name="eTH">
+                            </td></tr>
+                            <tr><td>Fri</td><td>
+                                <input type="number" name="eF">
+                            </td></tr>
+                        </table>
+                    </fieldset> <br>
+        
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+        
+                </form>
+            </td>
+                     <td width="50px" align="center" valign="top">
+                     <iframe width="600px" height="500px" src="https://www.youtube.com/embed/MvSkLCRrjyI?si=xMVFkuNDbhTsVlYB" allowfullscreen> </iframe>
+                     <p>Watch this video for addtional tips on healthy eating and exercise!</p>
+                     </td>
+        </tr>
+    </table>
+
+</body>
+</html>
